@@ -9,7 +9,6 @@ Already here are a couple of cool features that you won't find in perl5db.
 * Stopping on a return and setting the return value
 * GNU readline command completion of debugger commands.
 * Extensive on-line help for individual commands.
-* Command completion for debugger commands
 * Extensible command sets
 * More modularity and more tests
 * An "edit" command

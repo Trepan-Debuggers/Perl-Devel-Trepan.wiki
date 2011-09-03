@@ -12,8 +12,5 @@ Already here are a couple of cool features that you won't find in perl5db.
 * Extensible command sets
 * More modularity and more tests
 * An "edit" command
-
-Here are some planned features (that the other trepanning already) that aren't in _perl5db_:
-
 * syntax highlighting
 * simple evaluation of a line of source code before it gets run

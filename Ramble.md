@@ -14,3 +14,4 @@ Already here are a couple of cool features that you won't find in perl5db.
 * An "edit" command
 * syntax highlighting
 * simple evaluation of a line of source code before it gets run
+* built-in POSIX-style `set -x` tracing

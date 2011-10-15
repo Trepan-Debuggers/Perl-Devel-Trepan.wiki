@@ -1,6 +1,5 @@
 All of this I largely know how to do (because I have done before in another debugger)
 
-* Display Expressions
 * Watch variables
 * Out-of-process (and out of host) debugging
 * Signal Handling

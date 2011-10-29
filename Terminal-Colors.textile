@@ -9,12 +9,12 @@ By default the debugger has syntax highlighting. To turn it off, do _one_ of the
 * add _--no-highlight_ as a _trepanpl_ flag: 
 
 ```console
-$ trepan --no-highlight your-ruby-program.rb  # or --highlight
+$ trepanpl --no-highlight your-ruby-program.rb  # or --highlight
 ```
 
 * or use the debugger "set highlight" command:
 
-bc. (trepan): set highlight off # or on
+bc. (trepan): set highlight off # or on or reset
   highlight is off.  
 
 ***

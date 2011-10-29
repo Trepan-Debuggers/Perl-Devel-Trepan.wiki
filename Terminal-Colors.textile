@@ -88,7 +88,6 @@ sub setup()
 			       $ANSI_colors{'none'}],
 	);
     $perl_formatter;
-    $perl_formatter;
 }
 ```
 

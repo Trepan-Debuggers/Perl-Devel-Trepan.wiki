@@ -4,7 +4,7 @@ Using  [[Syntax::Highlight::Perl::Improved|http://search.cpan.org/~davidcyl/Synt
 
 Here is how to use. 
 
-By default the debugger has syntax highlighting. To turn it off, do _one_ of these things:
+By default the debugger has syntax highlighting. To turn it _off_, do one of these things:
 
 * add _--no-highlight_ as a _trepanpl_ flag: 
 

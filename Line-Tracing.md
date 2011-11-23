@@ -9,5 +9,8 @@ One of the cool things we can provide that the POSIX shells never did have is th
 
 [[Devel::Trepan-linetrace.png]]
 
+------
+
+Also see Devel::Trace / Devel::Trace::More -- awwaiid
 
 

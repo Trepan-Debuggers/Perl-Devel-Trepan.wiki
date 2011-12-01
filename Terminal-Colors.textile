@@ -6,10 +6,10 @@ Here is how to use.
 
 By default the debugger has syntax highlighting. To turn it _off_, do one of these things:
 
-* add _--no-highlight_ as a _trepanpl_ flag: 
+* add _--no-highlight_ as a _trepan.pl_ flag: 
 
 ```console
-$ trepanpl --no-highlight your-ruby-program.rb  # or --highlight
+$ trepan.pl --no-highlight your-ruby-program.rb  # or --highlight
 ```
 
 * or use the debugger "set highlight" command:

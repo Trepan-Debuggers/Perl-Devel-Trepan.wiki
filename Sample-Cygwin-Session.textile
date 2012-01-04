@@ -6,7 +6,8 @@ Below is a screenshot from a cygwin terminal. It has with no terminal customizat
 
 There is probably a bit of detail in the display below than one might miss if you are new to the trepanning debuggers. The two-character icons before the location, e.g. @--@ in @-- (five.pl:7)@ or @xx@ in @xx (five.pl:5)@ indicate the reason one is stopped. Here the reasons are in line stepping, and in hitting a breakpoint respectively. A longer descriptions are given in running the debugger command @info program@.
 
-The part after the icon in parenthesis is, of course, the location. For example line 7 of file _five.pl_ in the first case, and line 5 in the second. 
+The part after the icon in parenthesis is, of course, the location. For example line 7 of file _five.pl_ in the first case, and line 5 in the second. The parenthesized location format is used not only in _perl5db_ but in _gdb_ as well. Generally we use _gdb_ commands as a guide and where possible add command aliases for the _perl5db_ commands. So there is gdb's _backtrace_ but perldb's _T_ command can also be used. It is an alias for _backtrace_ Gdb's _bt_ is also an alias for _backtrace_. See the help for _alias_ for more information about aliases.  
+
 The text of prompts e.g. "(trepanpl)" and error messages, e.g. "__** Expecting five to be a file or function name__" are underlined. 
 
 If you are in nested debugging via the @debug@ command, the number parenthesis increases around the prompt for each level of debugging. 

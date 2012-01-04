@@ -4,15 +4,17 @@ Below is a screenshot from a cygwin terminal. It has with no terminal customizat
 
 [[Windows-Cygwin-Trepan.png]]
 
-There is probably a bit of detail in the display below than one might miss if you are new to the trepanning debuggers. The two-character icons before the location, e.g. `--` in `-- (five.pl:7)` or `xx` in `xx (five.pl:5)` indicate the reason one is stopped. Here the reasons are in line stepping, and in hitting a breakpoint respectively. A longer descriptions are given in running the debugger command `info program`.
+There is probably a bit of detail in the display below than one might miss if you are new to the trepanning debuggers. The two-character icons before the location, e.g. @--@ in @-- (five.pl:7)@ or @xx@ in @xx (five.pl:5)@ indicate the reason one is stopped. Here the reasons are in line stepping, and in hitting a breakpoint respectively. A longer descriptions are given in running the debugger command @info program@.
 
-The part after the icon in parenthesis is, of course, the location. For example line 7 of file _five.pl_ in the first case and line 5 in the second case. 
-The text of prompts e.g. "(trepanpl)" and error messages, e.g. __** Expecting five to be a file or function name__ are underlined. 
+The part after the icon in parenthesis is, of course, the location. For example line 7 of file _five.pl_ in the first case, and line 5 in the second. 
+The text of prompts e.g. "(trepanpl)" and error messages, e.g. "__** Expecting five to be a file or function name__" are underlined. 
 
-If you are in nested debugging via the `debug` command, the number parenthesis increases around the prompt for each level of debugging. 
+If you are in nested debugging via the @debug@ command, the number parenthesis increases around the prompt for each level of debugging. 
 
-Section headings and input that I typed are in bold. In listing Breakpoints with their breakpoint numbers a shown. Above "BO1" on line 5 indicates breakpoint 1. 
+Section headings and input that I typed are in bold. In listing Breakpoints with their breakpoint numbers a shown. Above "B01" on line 5 indicates breakpoint 1. 
 
 The command at the end where you see _info_ I had typed a tab and below that you see the valid completions. After that the input is redisplayed which is why you see another _info_ at the bottom.
 
+Finally, I'd like to call to your attention that how text that is not a debugger command is automatically evaluated and how the first character of the text is used to determine with the result is an array or a scalar. In those cases where the first character gives the wrong context, for example suppose you enter @@ARGV + 1@ and want that to be interpreted as a scalar. Then you could enter @eval$ @ARGV + 1@ or a shortand for this is @$ @ARGV + 1@. And @p @ARGV + 1@ as you would do in _perl5db_ also works.
 
+If you don't want text to be automatically evaluated, use @set auto eval off@. 

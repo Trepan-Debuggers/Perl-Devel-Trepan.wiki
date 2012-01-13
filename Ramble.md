@@ -7,11 +7,9 @@ As I now look at the code from the vantage point of other debuggers I've written
 Already here are a couple of cool features that you won't find in _perl5db_.
 
 * Stopping on a return and _setting_ the return value (more recent versions of _perl5db_ can print the value at a return).
-* GNU readline command completion of debugger commands. _In truth though much more work is needed here._
-* Extensive on-line help for individual commands.
+* GNU readline command completion of debugger commands. 
 * Extensible command sets
 * More modularity and more tests
-* An _edit_ command
 * Saving values of prior evaluations in global array _@DB::D_
 * Specifying the return type in an evaluation
 * syntax highlighting

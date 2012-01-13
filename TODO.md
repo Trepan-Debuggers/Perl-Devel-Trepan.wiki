@@ -1,8 +1,8 @@
 All of this I largely know how to do (because I have done before in another debugger)
 
-* Signal Handling
+* More solid Signal Handling
 * Save state over restart
-* User command directory
+* reliable evaluation in one of the callers frames (other than the current one)
 
 ***
 

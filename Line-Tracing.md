@@ -12,5 +12,6 @@ One of the cool things we can provide that the POSIX shells never did have is th
 ------
 
 Also see Devel::Trace / Devel::Trace::More -- awwaiid
+Cool! Do these colorize the lines? 
 
 

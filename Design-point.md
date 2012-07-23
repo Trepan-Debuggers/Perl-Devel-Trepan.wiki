@@ -2,14 +2,14 @@ In writing _Devel::Trepan_, I have been struggling with how big or all encompass
 
 In other debuggers I have written, some of the modules bundled here are split out.  In particular _Devel::Trepan::LineCache_, and the replacement _DB_ package could split out.
 
-Initially modules that _Devel::Trepan_ used was bit large, especially when the modules that _they_ use were considered. But I have since reduced this by splitting off into plugin-like add ons the various commands I find interesting but others may find esoteric. In particular this includes "disassemble: disassembling B code, and "shell" to enter an interactive shell from the debugger. 
+Initially modules that _Devel::Trepan_ used was bit large, especially when the modules that _they_ use were considered. But I have since reduced this by splitting off into plugin-like add ons the various commands I find interesting but others may find esoteric. In particular this includes `disassemble` to disassembling B code, and `shell` to enter an interactive shell from the debugger. 
 
 Initially I was using _Digest::SHA1_  to allow checking that source text matches
 what the debugger is using when debugging remotely. However later I switched that to _Digest::SHA_ since CPAN will tend to use that. 
 
 _rlib_ is used for relative loading of modules which helps my style of development. Syntax highlighting could be optional. But I figure if there is to be motion on people using the debugger it should probably come with features that the tried-and-true perl debugger doesn't have. 
 
-At one point there was a dependency on _Psh_ to allow going into a shell, but re.pl is a lot nicer. But since re.pl pulls in lots of its own dependencies starting with Moose, I suppose I have made that optional. 
+At one point there was a dependency on _Psh_ to allow going into a shell, but _re.pl_ is a lot nicer. But since _re.pl_ pulls in lots of its own dependencies starting with Moose, I suppose I have made that optional. 
 
 Terminal completion right now is optional - there is no explicit dependency on that. 
 

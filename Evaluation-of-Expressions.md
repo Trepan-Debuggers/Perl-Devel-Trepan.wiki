@@ -2,7 +2,7 @@
 
 I've been rethinking how evaluation of input should work. The same issues are relevant for <i>Devel::REPL</i> and other shells.
 
-Let's first start with the <i>eval</i> debugger command. Think of it as sort of like "p" or "x" in <i>perl5db</i>. But on closer inspection these commands work a bit differently.
+Let's first start with the <i>eval</i> debugger command. Think of it as sort of like "p" or "x" in <i>perl5db</i>. But on closer inspection these commands work a bit differently and I will describe the difference and motivate why I think this better.
 
 A fundamental fact of Perl is that a subroutine can query whether it was called in a scalar or an array context. So that suggests one needs two different kinds of <i>eval</i> for each context. The <i>eval</i> command allows for a suffix '@' or '$' to specify which context to evaluate to. In fact it's even more complicated than that. Like <i>gdb</i>, the debugger saves return values in a global to make it possible to use the results of that evaluation subsequently. So there are is also a hash context  and suffix '%', and what that does is prepend "<i>%hash_var = ...</i>" to the expression typed.</p>
 

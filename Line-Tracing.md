@@ -13,6 +13,7 @@ One of the cool things we can provide that the POSIX shells never did have is th
 
 Also see Devel::Trace / Devel::Trace::More -- awwaiid
 
-Cool! Do these colorize the lines? - rocky
+rocky: 
+Cool! Do these colorize the traced Perl code? Another difference is the dynamic behavior. In Devel::Trace you can start and stop tracing inside your program by modifying the program. But since this is inside a debugger you don't have to modify the program but can decide which portion to trace at run-time using debugger commands. TMTOWTDI. 
 
 

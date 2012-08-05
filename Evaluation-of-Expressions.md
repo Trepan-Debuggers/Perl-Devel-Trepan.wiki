@@ -1,10 +1,12 @@
+<i>Note: See also my [perl blog](http://blogs.perl.org/users/rockyb/2012/08/develtrepan-debugger-evaluation-of-perl-statements.html)</i>
+
 I've been rethinking how evaluation of input should work. The same issues are relevant for <i>Devel::REPL</i> and other shells.
 
-Let's first start with the eval command. Think of it as sort of like "p" or "x" in <i>perl5db</i>. But on closer inspection these commands work a bit differently.
+Let's first start with the <i>eval</i> debugger command. Think of it as sort of like "p" or "x" in <i>perl5db</i>. But on closer inspection these commands work a bit differently.
 
-A fundamental fact of Perl is that a subroutine can query whether it was called in a scalar or an array context. So that suggests one needs two different kinds of eval for each context. The <i>eval</i> command allows for a suffix '@' or '$' to specify which context to evaluate to. In fact it's even more complicated than that. Like <i>gdb</i>, the debugger saves return values in a global to make it possible to use the results of that evaluation subsequently. So there are is also a hash context  and suffix '%', and what that does is prepend "<i>%hash_var = ...</i>" to the expression typed.</p>
+A fundamental fact of Perl is that a subroutine can query whether it was called in a scalar or an array context. So that suggests one needs two different kinds of <i>eval</i> for each context. The <i>eval</i> command allows for a suffix '@' or '$' to specify which context to evaluate to. In fact it's even more complicated than that. Like <i>gdb</i>, the debugger saves return values in a global to make it possible to use the results of that evaluation subsequently. So there are is also a hash context  and suffix '%', and what that does is prepend "<i>%hash_var = ...</i>" to the expression typed.</p>
 
-When no suffix is given, we also look at the leading character of the text entered and if there is a sigil '@', '%', or '$' we use that for the "context". Of course this could be wrong, for example <i>eval @ARGV == 0</i> is a scalar even though the leading character of the text is '@'. But I maintain that one could rewrite this as one of the following:
+When no suffix is given, we also look at the leading non-blank character of the text entered; if there we find one of the sigils '@', '%', or '$' we use that for the "context". Of course this could be wrong, for example <i>eval @ARGV == 0</i> is a scalar even though the leading character of the text is '@'. But I maintain that one could rewrite this as one of the following:
 
      eval 0 == @ARGV
      eval$ @ARGV == 0  # or eval$ 0 == @ARGV

@@ -1,0 +1,33 @@
+When _Devel::Trepan_ enters it reports where you are, same as _perl5db_. However different is the addition of a two-character event icon:
+
+In _perl5db_:
+
+bc. $ perl -d test.pl
+...
+main::(/tmp/test.pl:1):	$x = 'first line of program';
+  DB<1>
+
+In _trepan.pl_:
+
+bc. $ trepan.pl test.pl
+-- main::(/tmp/test.pl:1)
+^^ two-character icon here
+$x = 'first line of program';
+(trepanpl): 
+
+Above '==--==' indicates we are at a line event. Here is a list of all of the icons and what they mean:
+
+|*icon*|*event* *name*|
+|xx|brkpt|
+|==->==|call|
+|:o|debugger-call|
+|==--==|line|
+|==XX==|post-mortem|
+|<-|return|
+|!!|signal|
+|x1|tbrkpt|
+|:x|terminated|
+|==|trace|
+|?!|unknown|
+|wa|watch|
+

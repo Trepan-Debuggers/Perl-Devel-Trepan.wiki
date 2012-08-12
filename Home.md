@@ -8,4 +8,5 @@ Not much here yet.
 * [[Debugger-Macros]]
 * [[Line-Tracing]]
 * [[Sample-Cygwin-Session]]
+* [[Event Icons]]
 * [[TODO]]

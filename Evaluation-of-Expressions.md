@@ -16,7 +16,7 @@ When no suffix is given, we also look at the sigil of the next token entered. (B
 
 So it doesn't strike me that this is too constraining.
 
-A couple of last things. Above, I said there is an _eval_ command.  although that is correct, things are a little more complicated in order to make things work more simply in the usual case. The debugger has an "auto evaluation" mode and that is turned on by default. When you type something that isn't a debugger command, the text is automatically considered an _eval_ command and sigils are checked to determine the default type. And to reduce typing, by default I have aliases of _eval$_, _eval%_ and _eval@_ to _$_, and _@_ respectively. So above where we write: _eval$ @ARGV == 0_, you could also write: _$ @ARGV == 0_. 
+A couple of last things. Above, I said there is an _eval_ command.  although that is correct, things are a little more complicated in order to make things work more simply in the usual case. The debugger has an "auto evaluation" mode and that is turned on by default. When you type something that isn't a debugger command, the text is automatically considered an _eval_ command and sigils are checked to determine the default type. And to reduce typing, by default I have aliases of _eval$_, and _eval@_ to _$_, and _@_ respectively. So above where we write: _eval$ @ARGV == 0_, you could also write: _$ @ARGV == 0_. 
 
 
 With auto evaluation and sigils, the above ways to write `0 == @ARGV` are:

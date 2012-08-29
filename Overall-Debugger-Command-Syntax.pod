@@ -3,7 +3,7 @@ The intent of this file is to live in both in the github wiki and as
 part of on-line help documentation
 lib/Devel/Trepan/CmdProcess/Command/Help/...
 
-=h2 Overall Debugger Command Syntax
+=head2 Overall Debugger Command Syntax
 
 If the first non-blank character of a line starts with #, 
 the command is ignored. 
@@ -65,7 +65,7 @@ If C<auto eval> is not set on, or if running the Perl statement
 produces an error, we display an error message that the entered string
 is "undefined".
 
-=h1 See also
+=head2 See also
 
 =over 4
 

@@ -310,7 +310,7 @@ is the most recent frame. If no count is given, move down 1.
 
 =item *
 
-    L<Overall Debugger Command Syntax|https://github.com/rocky/Perl-Devel-Trepan/wiki/Overall-Debugger-Command-Syntax>a
+L<Overall Debugger Command Syntax|https://github.com/rocky/Perl-Devel-Trepan/wiki/Overall-Debugger-Command-Syntax>
 
 =back
 

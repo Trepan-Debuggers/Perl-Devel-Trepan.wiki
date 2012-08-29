@@ -3,7 +3,7 @@ The intent of this file is to live in both in the github wiki and as
 part of on-line help documentation
 lib/Devel/Trepan/CmdProcess/Command/Help/...
 
-=h1 Overall Debugger Command Syntax
+=h2 Overall Debugger Command Syntax
 
 If the first non-blank character of a line starts with #, 
 the command is ignored. 
@@ -71,10 +71,10 @@ is "undefined".
 
 =item  *
 
-  help syntax examples
+help syntax examples
 
 =item *
 
-  help syntax suffix
+help syntax suffix
 
 =back

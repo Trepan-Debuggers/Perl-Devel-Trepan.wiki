@@ -3,6 +3,7 @@ All of this I largely know how to do (because I have done before in another debu
 * More solid Signal Handling
 * Save state over restart
 * reliable evaluation in one of the callers frames (other than the current one)
+* Plugin for Variable::Magic
 
 ***
 

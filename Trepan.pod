@@ -116,7 +116,7 @@ command, but rather some of the more basic commands and options.
 
 =item *
 
-L</"Commands involving Running the program">
+L</"Commands involving running the program">
 
 =item * 
 
@@ -137,7 +137,7 @@ L</"Syntax of debugger commands">
 =back 
 
 
-=head3 Commands involving Running the program
+=head3 Commands involving running the program
 
 =over 
 

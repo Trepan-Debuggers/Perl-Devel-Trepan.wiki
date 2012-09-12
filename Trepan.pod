@@ -156,7 +156,7 @@ exceptions.
 If a parameter is given, a temporary breakpoint is set at that position
 before continuing. 
 
-=head4 Examples:
+Examples:
 
  continue
  continue 10    # continue to line 10
@@ -166,12 +166,6 @@ See also L<C<step>|Devel::Trepan::CmdProcessor::Command::Step>,
 L<C<next>|Devel::Trepan::CmdProcessor::Command::Next>,
 L<C<finish>|Devel::Trepan::CmdProcessor::Command::Finis> commands and
 C<help location>.
-
-Examples:
-
-    continue
-    continue 10    # continue to line 10
-    continue gcd   # continue to first instruction of method gcd
 
 =head4 finish
 

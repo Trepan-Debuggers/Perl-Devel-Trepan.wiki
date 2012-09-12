@@ -11,9 +11,11 @@ Already here are a couple of cool features that you won't find in _perl5db_.
 * Extensible command sets
 * More modularity and more tests
 * Saving values of prior evaluations in global array _@DB::D_
+* Debugger Macros written in Perl
 * Specifying the return type in an evaluation
-* syntax highlighting
-* simple evaluation of a line of source code before it gets run
-* built-in POSIX-style `set -x` tracing
+* Syntax highlighting
+* Context Sensitive command completion
+* Simple evaluation of a line of source code before it gets run
+* Command POD-formatted help available inside the debugger
 
 and of course... _gdb_-style commands.

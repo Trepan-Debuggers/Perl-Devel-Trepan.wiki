@@ -341,9 +341,7 @@ The prefaces are interpreted as follows:
 
 If I<num> is starts with a digit, I<num> is taken to be a breakpoint number.
 
-=head4 disable
-
-disable I<bp-number> [I<bp-number> ...]
+=head4 disable I<bp-number> [I<bp-number> ...]
     
 Disables the breakpoints given as a space separated list of breakpoint
 numbers. See also C<info break> to get a list of breakpoints

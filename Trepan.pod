@@ -189,7 +189,8 @@ Examples:
  quit 0               # same as "quit"
  quit! 1              # unconditional quit setting exit code 1
 
-See also L<C<kill>|Devel::Trepan::CmdProcessor::Command::Kill>.
+See also L<C<kill>|Devel::Trepan::CmdProcessor::Command::Kill> and
+C<set confirm>.
 
 =head4 kill [I<signal-number>|I<signal-name>]
 

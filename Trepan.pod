@@ -268,9 +268,7 @@ Examples:
 
 =head3 Making the program stop at certain points
 
-=head4 break
-
-break [I<location>] [if I<condition>]
+=head4 break [I<location>] [if I<condition>]
 
 Set a breakpoint. If I<location> is given use the current stopping
 point. An optional condition may be given.

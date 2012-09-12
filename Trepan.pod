@@ -21,7 +21,7 @@ L<trepanning debuggers|http://github.com/rocky/rb-trepanning/wiki>.
 
 =head2 Features: 
 
-=over 4
+=over
 
 =item * 
 
@@ -112,8 +112,6 @@ The help system follows the gdb classificiation. Below is not a full
 list of commands, nor does it contain the full list of options on each
 command, but rather some of the more basic commands and options.
 
-=head3 Table of Contents of Basic Commands
-
 =over
 
 =item *
@@ -161,7 +159,7 @@ L</"step out (finish)">
 
 =item *
 
-L</"quit[!] [unconditionally] [I<exit-code>]">
+L</"terminate gently (quit)">
 
 =item * 
 
@@ -356,7 +354,41 @@ Examples:
 
 =head3 Making the program stop at certain points
 
-=head4 break [I<location>] [if I<condition>]
+=over
+
+=item *
+
+L</"Set a breakpoint (break)">
+
+=item *
+
+L</"Set a temporary breakpoint (tbreak)">
+
+=item *
+
+L</"Add or modify a condition on a breakpoint (condition)">
+
+=item *
+
+L</"Delete some breakpoints (delete)">
+
+=item *
+
+L</"Enable some breakpoints (enable)">
+
+=item *
+
+L</"Disable some breakpoints (disable)">
+
+=item *
+
+L</"Set an action before a line is executed (action)">
+
+=back
+
+=head4 Set a breakpont (break)
+
+break [I<location>] [if I<condition>]
 
 Set a breakpoint. If I<location> is given use the current stopping
 point. An optional condition may be given.
@@ -373,7 +405,9 @@ When a breakpoint is hit the event icon is C<xx>.
 
 See also C<help breakpoints>.
 
-=head4 tbreak [I<location>]
+=head4 Set a temporary breakpoint (tbreak)
+
+tbreak [I<location>]
 
 Set a one-time breakpoint. The breakpoint is removed after it is hit.
 If no location is given use the current stopping point.
@@ -387,7 +421,9 @@ When a breakpoint is hit the event icon is C<x1>.
 
 See also C<break> and C<help breakpoints>.
 
-=head4 condition I<bp-number> I<Perl-expression>
+=head4 Add or modify a condition on a breakpoint (condition)
+
+condition I<bp-number> I<Perl-expression>
 
 I<bp-number> is a breakpoint number.  I<perl-expresion> is a Perl
 expression which must evaluate to true before the breakpoint is
@@ -401,7 +437,9 @@ Examples:
 
 See also "break", "enable" and "disable".
 
-=head4 delete [I<bp-number> [I<bp-number>...]]  
+=head4 Delete some breakpoints (delete)
+
+delete [I<bp-number> [I<bp-number>...]]  
 
 Delete some breakpoints.
 
@@ -411,7 +449,9 @@ all breakpoints, give no arguments.
 See also the C<clear> command which clears breakpoints by line number
 and C<info break> to get a list of breakpoint numbers.
 
-=head4 enable I<num> [I<num> ...]
+=head4 Enable some breakpoints
+
+enable I<num> [I<num> ...]
     
 Enables breakpoints, watch expressions or actions given as a space
 separated list of numbers which may be prefaces with an 'a', 'b', or 'w'.
@@ -429,12 +469,16 @@ The prefaces are interpreted as follows:
 
 If I<num> is starts with a digit, I<num> is taken to be a breakpoint number.
 
-=head4 disable I<bp-number> [I<bp-number> ...]
+=head4 Disable some breakpoints (disable)
+
+disable I<bp-number> [I<bp-number> ...]
     
 Disables the breakpoints given as a space separated list of breakpoint
 numbers. See also C<info break> to get a list of breakpoints
 
-=head4 action I<position> I<Perl-statement>
+=head4 Set an action before a line is executed (action)
+
+action I<position> I<Perl-statement>
 
 Set an action to be done before the line is executed. If line is
 C<.>, set an action on the line about to be executed. The sequence

@@ -192,7 +192,7 @@ Examples:
 See also L<C<kill>|Devel::Trepan::CmdProcessor::Command::Kill> and
 C<set confirm>.
 
-=head4 kill [I<signal-number>|I<signal-name>]
+=head4 kill[!] [I<signal-number>|I<signal-name>]
 
 Kill execution of program being debugged.
 

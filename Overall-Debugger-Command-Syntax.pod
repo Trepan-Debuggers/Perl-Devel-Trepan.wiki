@@ -69,7 +69,7 @@ is "undefined".
 
 =over 4
 
-=item  *
+=item *
 
 help syntax examples
 

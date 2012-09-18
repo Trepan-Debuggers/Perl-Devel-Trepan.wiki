@@ -528,11 +528,7 @@ I<Examples:>
 
 =item *
 
-<<<<<<< HEAD
 L</"Print all or parts of the call stack (backtrace)">
-=======
-L</"Print a backtrace (backtrace)">
->>>>>>> fd65844fde7c4767e26cfc70c75b0df8d2297be9
 
 =item *
 
@@ -548,11 +544,7 @@ L</"Move to a less recent frame (down)">
 
 =back
 
-<<<<<<< HEAD
 =head4 Print call stack (backtrace)
-=======
-=head4 Print a backtrace (backtrace)
->>>>>>> fd65844fde7c4767e26cfc70c75b0df8d2297be9
 
 B<backtrace> [I<count>]
 

@@ -143,6 +143,11 @@ L</"Syntax of debugger commands">
 
 =head3 Commands involving running the program
 
+The commands in the section involve controlling execution of the
+program, either by kinds of stepping (step into, step over, step out)
+restarting or termintating the program altogether. However setting
+breakpoints is in L</Making the program stop at certain points>.
+
 =over 
 
 =item * 
@@ -524,6 +529,22 @@ I<Examples:>
 
 =head3 Examining the call stack
 
+The commands in this section show the call stack and let set a
+reference for the default call stack which other commands like C<list>
+or C<break> use as a position when one is not specified.
+
+The most recent call stack entry is 0. Except for the relative motion
+commands C<up> and C<down>, Generally you can refer to the oldest or
+top-level stack entry with -1 and negative numbers refer to the stack
+from the other end. 
+
+Beware that in contrast to debuggers in other programming languages,
+Perl really doesn't have an easy way for one to evaluate statements
+and expressions other than at the most recent call stack.  There are
+ways to see lexical variables I<my> and I<our>, however localized
+variables which can hide global variables and other lexicals variables
+can be problematic.
+
 =over
 
 =item *
@@ -743,7 +764,8 @@ options:
     -p | --port NUMBER
     -a | --address
 
-Put debugger in server mode which opens a socket for debugger connections
+Suspends interactive debugger session and puts debugger in server mode
+which opens a socket for debugger connections
 
 =head4 Run debugger commands from a file (source)
 

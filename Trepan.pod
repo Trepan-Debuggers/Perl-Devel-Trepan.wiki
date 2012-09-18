@@ -246,18 +246,18 @@ B<finish>
 Continue execution until the program is about to leave the current
 function. Sometimes this is called 'step out'.
 
-=head4 Terminate gently (quit)
+=head4 Gently exit debugged program (quit)
 
 B<quit>[B<!>] [B<unconditionally>] [I<exit-code>]
 
 Gently exit the debugger and debugged program.
 
-The program being debugged is exited via I<exit()> which runs the Kernel
-I<at_exit> finalizers. If a return code is given, that is the return code
-passed to I<exit()> - presumably the return code that will be passed back
-to the OS. If no exit code is given, 0 is used.
+The program being debugged is exited via I<exit()> which runs the
+Kernel I<at_exit()> finalizers. If a return code is given, that is the
+return code passed to I<exit()> - presumably the return code that will
+be passed back to the OS. If no exit code is given, 0 is used.
 
-I<Examples:> 
+B<Examples:>
 
  quit                 # quit prompting if we are interactive
  quit unconditionally # quit without prompting
@@ -265,8 +265,8 @@ I<Examples:>
  quit 0               # same as "quit"
  quit! 1              # unconditional quit setting exit code 1
 
-See also L<C<kill>|Devel::Trepan::CmdProcessor::Command::Kill> and
-C<set confirm>.
+See also C<set confirm> and
+L<C<kill>|Devel::Trepan::CmdProcessor::Command::Kill>.  
 
 =head4 Hard termination (kill)
 
@@ -633,10 +633,6 @@ L</"Define a macro (macro)">
 
 =item *
 
-L</"Gently exit debugged program (quit)">
-
-=item *
-
 L</"Allow remote connections (server)">
 
 =item *
@@ -728,28 +724,6 @@ you use for other debugger commands, no commas or parenthesis. That is:
 rather than C<fin+(3,2)> or C<fin+ 3, 2>.
 
 See also C<info macro>.
-
-=head4 Gently exit debugged program
-
-B<quit>[B<!>] [B<unconditionally>] [I<exit-code>]
-
-Gently exit the debugger and debugged program.
-
-The program being debugged is exited via I<exit()> which runs the
-Kernel I<at_exit()> finalizers. If a return code is given, that is the
-return code passed to I<exit()> - presumably the return code that will
-be passed back to the OS. If no exit code is given, 0 is used.
-
-B<Examples:>
-
- quit                 # quit prompting if we are interactive
- quit unconditionally # quit without prompting
- quit!                # same as above
- quit 0               # same as "quit"
- quit! 1              # unconditional quit setting exit code 1
-
-See also C<set confirm> and
-L<C<kill>|Devel::Trepan::CmdProcessor::Command::Kill>.  
 
 =head4 Gently exit debugged program (quit)
 

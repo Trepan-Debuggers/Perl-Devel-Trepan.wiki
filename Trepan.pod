@@ -168,7 +168,7 @@ L</"Step out (finish)">
 
 =item *
 
-L</"Terminate gently (quit)">
+L</"Gently exit debugged program (quit)">
 
 =item * 
 
@@ -365,6 +365,18 @@ I<Examples:>
 
 =head3 Making the program stop at certain points
 
+A I<Breakpoint> is a way to have the program stop at a pre-determined
+location. A breakpoint can be perminant or one-time. A one-time
+breakpoint is removed as soon as it is hit. In a sense, stepping is
+like setting one-time breakpoints. Breakpoints can also be disabled
+which allows you to temporarily ignore stopping at that breakpoint
+while it is disabled. Finally one can control conditions under which a
+breakpoint is enacted upon. 
+
+Another way to force a stop is to watch to see if the value of an
+expression changes. Often that expression is simply examinging a
+variable's value. 
+
 =over
 
 =item *
@@ -534,9 +546,9 @@ reference for the default call stack which other commands like C<list>
 or C<break> use as a position when one is not specified.
 
 The most recent call stack entry is 0. Except for the relative motion
-commands C<up> and C<down>, Generally you can refer to the oldest or
-top-level stack entry with -1 and negative numbers refer to the stack
-from the other end. 
+commands C<up> and C<down>, you can refer to the oldest or top-level
+stack entry with -1 and negative numbers refer to the stack from the
+other end.
 
 Beware that in contrast to debuggers in other programming languages,
 Perl really doesn't have an easy way for one to evaluate statements
@@ -565,7 +577,7 @@ L</"Move to a less recent frame (down)">
 
 =back
 
-=head4 Print call stack (backtrace)
+=head4 Print all or parts of the call stack (backtrace)
 
 B<backtrace> [I<count>]
 
@@ -704,7 +716,7 @@ C<finish> followed by C<step>:
  macro fin+ sub{ ['finish', 'step']}
 
 If you wanted to parameterize the argument of the C<finish> command
-you could do that this way:
+you could do it this way:
 
   macro fin+ sub{ \
                   ['finish', 'step ' . (shift)] \

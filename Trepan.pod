@@ -116,27 +116,27 @@ command, but rather some of the more basic commands and options.
 
 =item *
 
-L<Commands involving running the program>
+L</"Commands involving running the program">
 
 =item * 
 
-L<Examining data>
+L</"Examining data">
 
 =item * 
 
-L<Making the program stop at certain points>
+L</"Making the program stop at certain points">
 
 =item * 
 
-L<Examining the call stack>
+L</"Examining the call stack">
 
 =item * 
 
-L<Support facilities>
+L</"Support facilities">
 
 =item * 
 
-L<Syntax of debugger commands>
+L</"Syntax of debugger commands">
 
 =back 
 
@@ -653,11 +653,9 @@ L</"Run debugger commands from a file (source)">
 
 =item *
 
-L</"Load or Reload something Perlish (load)">
+L</"Load or Reload something Perlish">
 
-=item *
-
-L</"Modify parts of the Debugger Environment (set, show)">
+L</"Modify parts of the Debugger Environment">
 
 =back
 

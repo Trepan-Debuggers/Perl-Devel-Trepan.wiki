@@ -6,7 +6,7 @@ Let's first start with the <i>eval</i> debugger command. Think of it as sort of 
 
 A fundamental fact of Perl is that a subroutine can query whether it was called in a scalar or an array context. So that suggests one needs two different kinds of <i>eval</i> for each context. The <i>eval</i> command allows for a suffix '@' or '$' to specify which context to evaluate to. In fact it's even more complicated than that. Like <i>gdb</i>, the debugger saves return values in a global to make it possible to use the results of that evaluation subsequently.
 
-<em>perl5db</em> make no attempt to figure out the context and just treats what you type as a scalar. However I think we can do better and below is the heuristic used.
+<em>perl5db</em> makes no attempt to figure out the context and just treats what you type as a scalar. However I think we can do better and below is the heuristic used.
 
 When no suffix is given, we also look at the sigil of the next token entered. (By "token" I mean that any initial leading blanks are ignored.) If the sigil is '@', or '$', we use that for the "context". Of course, this might not be how Perl would interpret this. For example, <i>eval @ARGV == 0</i> is a scalar even though the leading character of the text is '@'. But I maintain that one could rewrite this as one of the following:
 

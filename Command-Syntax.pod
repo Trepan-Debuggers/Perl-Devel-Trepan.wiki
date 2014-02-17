@@ -3,8 +3,6 @@ The intent of this file is to live in both in the github wiki and as
 part of on-line help documentation
 lib/Devel/Trepan/CmdProcess/Command/Help/...
 
-=head1 Overall Debugger Command Syntax
-
 If the first non-blank character of a line starts with #, 
 the command is ignored. 
 

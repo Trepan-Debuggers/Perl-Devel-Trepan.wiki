@@ -1133,7 +1133,7 @@ L<Data::Dumper::Perltidy> allows one to Use I<Data::Dumper::Perltidy> to format 
 
 =item *
 
-L<Term::ReadLine::Perl> allows editing on the command line and command completion. This Module is preferred over L<Term::ReadLine::Gnu>.
+L<Term::ReadLine::Perl5> allows editing on the command line and command completion. This Module is preferred over L<Term::ReadLine::Gnu>.
 
 =item *
 
@@ -1153,6 +1153,10 @@ debuggers will ultimately be compared with
 =item *
 
 L<Devel::ebug>
+
+=item *
+
+L<Devel::hdb>
 
 =item *
 

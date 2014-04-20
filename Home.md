@@ -8,6 +8,7 @@ Welcome to the Perl-Devel-Trepan wiki! Here is what we've got...
   * [Location, Location, Location](http://blogs.perl.org/users/rockyb/2012/08/location-location-location.html)
 * [[Design-point]]
 * [[Ramble]]
+* [[Optional Plugins]]
 * [[Evaluation of Expressions]]
 * [[Terminal-Colors]]
 * [[Debugger-Macros]]

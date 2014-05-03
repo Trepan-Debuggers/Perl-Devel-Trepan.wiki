@@ -2,6 +2,7 @@ In some cases when you have recommended Perl Modules installed, _Devel::Trepan_ 
 
 # Optional Modules
 * [Devel::Callsite](https://metacpan.org/pod/Devel::Callsite) &mdash; allows _Devel::Trepan_ to get and list specific OP addresses so you can know precisely where your program is stopped.
+* [Data::Dumper::Concise](https://metacpan.org/pod/Data::Dumper::Concise) &mdash; basically *Data::Dumper* with some options set to make output more concise.
 * [Data::Printer](https://metacpan.org/pod/Data::Printer) &mdash; the best of data structure display modules, in my opinion.
 * [Eval::WithLexicals](https://metacpan.org/pod/Eval::WithLexicals) &mdash; adds support of evaluation up the call stack of *my* and *our* variables. Alas, there is no way to geta local variable values.
 * [Term::ReadLine::Perl5](https://metacpan.org/pod/Term::ReadLine::Perl5) &mdash; gives (much better) command completion and the ability to save readline history.

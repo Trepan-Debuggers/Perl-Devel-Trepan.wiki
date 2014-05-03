@@ -162,11 +162,12 @@ L<Step into (step)|Devel::Trepan::CmdProcessor::Command::Step>
 
 =item *
 
-L<Step over (next)|Devel::Trepan::CmdProcessor::Command:Next>
+L<Step over (next)|Devel::Trepan::CmdProcessor::Command::Next>
 
 =item *
 
 L<Continue execution (continue)|Devel::Trepan::CmdProcessor::Command::Continue>
+
 =item *
 
 L<Step out (finish)|Devel::Trepan::CmdProcessor::Command::Finish>

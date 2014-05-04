@@ -1,0 +1,15 @@
+=head2 About
+
+This page aims to list some possible style issues that should be considered to be fixed in Trepan.
+
+=head3 "use strict; use warnings; " on the same line.
+
+See L<http://blog.urth.org/2012/10/07/please-dont-write-snowflake-code/> .
+
+=head3 The "Build.PL" file has the executable bit.
+
+See L<https://github.com/rocky/Perl-Devel-Trepan/issues/33> .
+
+=head3 "use rlib;".
+
+The use of "use rlib;" causes partial identifiers in the used modules which need to be mentally converted into their expansion.

@@ -81,7 +81,11 @@ effect. See L</Plugins> and L</Recommended Modules> below.
 
 From a shell:
 
-    $ trepan.pl [trepan-opts] -- perl-program [perl-program-opts]
+    $ trepan.pl [trepan-opts] [--] perl-program [perl-program-opts]
+
+Or for those who prefer the traditional Perlish way:
+
+    $ perl -d:Trepan perl-program [perl-program-opts]
 
 For out-of-process (and possibly out-of server) debugging:
 

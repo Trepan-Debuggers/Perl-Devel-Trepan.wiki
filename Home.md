@@ -15,11 +15,6 @@ Welcome to the Perl-Devel-Trepan wiki! Here is what we've got...
 * [[Line-Tracing]]
 * [[Sample-Cygwin-Session]]
 * [[Event Icons]]
-* Syntax Help
-  * [[Command Syntax]]
-  * [[Command Examples]]
-  * [[Location Syntax]]
-  * [[Filename Syntax]]
 * [[TODO]]
-
+* [[Trepan for perl5db users]]
 * [[Possible Style Issues]]

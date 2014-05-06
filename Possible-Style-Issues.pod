@@ -2,6 +2,8 @@
 
 This page aims to list some possible style issues that should be considered to be fixed in Trepan.
 
+I<Rocky's Note: Many of these I don't find all that interesting. If you want to effect a change in the style, write significant portions of code that improve functionality.>
+
 =head3 "use strict; use warnings; " on the same line.
 
 See L<http://blog.urth.org/2012/10/07/please-dont-write-snowflake-code/> .

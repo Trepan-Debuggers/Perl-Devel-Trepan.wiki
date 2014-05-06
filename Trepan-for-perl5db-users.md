@@ -26,8 +26,8 @@ I'm used to invoking the perl debugger via `perl -d`:
 
 How to I swap in *Devel::Trepan* instead? 
 
-Change `-d` to -d:Trepan. For example: 
+Change `-d` to `-d:Trepan`. For example: 
 
          perl -d:Trepan -Ilib some_program
 
-But if you want to set options, you'll have to do that via the environment variable *TREPANPL_OPTS*. Hold your nose and use the `--verbose` option on `trepan.pl` to see what actually gets passed in *TREPANPL_OPTS*, or run `eval $ENV{TREPANPL_OPTS}` inside the debugger. 
+But if you want to set options, you'll have to do that via the environment variable *TREPANPL_OPTS*. Hold your nose and use the `--verbose` option on *trepan.pl* to see what actually gets passed in *TREPANPL_OPTS*, or run `eval $ENV{TREPANPL_OPTS}` inside the debugger. 

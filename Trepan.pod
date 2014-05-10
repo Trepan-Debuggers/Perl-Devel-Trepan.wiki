@@ -373,6 +373,10 @@ L<List the completions for the rest of the line|Devel::Trepan::CmdProcessor::Com
 
 =item *
 
+L<Loading or reloading Debugger or Perlish things|Devel::Trepan::CmdProcessor::Command::Load>
+
+=item *
+
 L<Define a macro (macro)|Devel::Trepan::CmdProcessor::Command::Macro>
 
 =item *

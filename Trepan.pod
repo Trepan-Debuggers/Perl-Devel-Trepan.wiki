@@ -389,7 +389,7 @@ L<Run debugger commands from a file (source)|Devel::Trepan::CmdProcessor::Comman
 
 =item *
 
-L<Modify parts of the Debugger Environment(set)|Devel::Trepan::CmdProcessor::Command::Set>
+L<Modify parts of the Debugger Environment (set)|Devel::Trepan::CmdProcessor::Command::Set>
 
 =item *
 

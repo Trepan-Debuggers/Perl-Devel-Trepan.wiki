@@ -13,6 +13,7 @@ Welcome to the Perl-Devel-Trepan wiki! Here is what we've got...
 * [[Terminal-Colors]]
 * [[Debugger-Macros]]
 * [[Line-Tracing]]
+* [[Package and Function Introspection]]
 * [[Sample-Cygwin-Session]]
 * [[Event Icons]]
 * [[TODO]]

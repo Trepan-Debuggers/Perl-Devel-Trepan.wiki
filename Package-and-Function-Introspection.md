@@ -1,0 +1,3 @@
+Recently Jeffrey Ryan Thalhammer asked about variable, and subroutine completion and this got me thinking.
+
+I have added completion routines for packages, and functions. This is in `info packages` and `info functions` and `complete`. More later...

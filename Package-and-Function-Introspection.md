@@ -1,7 +1,7 @@
 Recently Jeffrey Ryan Thalhammer asked about variable, and subroutine completion and this got me thinking.
 
 ## Info functions and Info packages
-When he aske, there was a debugger command [info functions](https://metacpan.org/pod/Devel::Trepan::CmdProcessor::Command::Info::Functions) which listed functions matching some regular expression. (There is also a *gdb* command of the same name.) That understood a fully qualified function name. 
+When he asked, there was a debugger command [info functions](https://metacpan.org/pod/Devel::Trepan::CmdProcessor::Command::Info::Functions) which listed functions matching some regular expression. (There is also a *gdb* command of the same name.) That understood a fully qualified function name. 
 
 It occurred to me that I could just as easily add an adjunct  [info packages](https://metacpan.org/pod/Devel::Trepan::CmdProcessor::Command::Info::Packages) which basically takes the
 data used make up `info functions`, but just index it according to package.

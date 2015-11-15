@@ -249,7 +249,7 @@ L<Cancel some expressions to be displayed when program stops
 
 =item *
 
-L<Deparse source code via B::Deparse (deparse)|Devel::Trepan::CmdProcessor::Command::Deparse>
+L<Deparse source code via B::DeparseTree (deparse)|Devel::Trepan::CmdProcessor::Command::Deparse>
 
 =item *
 
@@ -429,7 +429,7 @@ L<Debugger Command Examples|Devel::Trepan::CmdProcessor::Command::Help::examples
 =head1 BUGS/CAVEATS
 
 Because this should be useful in all sorts of environments such as
-back to perl 5.008, we often can make use of newer Perlisms nor can we
+back to perl 5.008, we often can not make use of newer Perlisms nor can we
 I<require> by default all of the modules, say for data printing, stack
 inspection, or interactive terminal handling. That said, if you have a
 newer Perl or the recommended modules or install plugins, you'll get
@@ -468,6 +468,9 @@ L<Devel::Trepan Debugger evaluation of Perl statements|http://blogs.perl.org/use
 L<Location, Location, Location|http://blogs.perl.org/users/rockyb/2012/08/location-location-location.html>
 
 =item *
+L<Exact Perl location with B::DeparseTree (and Devel::Callsite)|http://blogs.perl.org/users/rockyb/2015/11/exact-perl-location-with-bdeparse-and-develcallsite.html>
+
+=item *
 
 L<Devel::Trepan github wiki|https://github.com/rocky/Perl-Devel-Trepan/wiki>
 
@@ -483,6 +486,11 @@ L<Devel::Trepan::Shell> adds a debugger C<shell> command support via L<Devel::RE
 
 =item *
 
+L<Devel::Trepan::Deparse> adds deparsing the code you are running. With this, you can find out I<exactly> where you are stopped. See
+L<Exact Perl location with B::Deparse (and Devel::Callsite)|http://blogs.perl.org/users/rockyb/2015/11/exact-perl-location-with-bdeparse-and-develcallsite.html>
+
+=item *
+
 L<Devel::Trepan::Disassemble> adds a debugger C<disassemble> command
 support via L<B::Concise>
 
@@ -494,12 +502,6 @@ I<Devel::Trepan> will detect automatically whether any of these
 modules are present. If so, additional capabilies are available.
 
 =over 4
-
-=item *
-
-L<Devel::Callsite> allows you to see the exact location of where you
-are stopped. Location reporting changes by default to show the current
-OP address, when this module is present.
 
 =item *
 L<Enbugger> allows you to enter the debugger without previously having your program compiled for debugging.
@@ -560,7 +562,7 @@ GUI. The front end talks via a REST service.
 
 =head1 COPYRIGHT
 
-Copyright (C) 2011, 2012, 2014 Rocky Bernstein <rocky@cpan.org>
+Copyright (C) 2011, 2012, 2014-2015 Rocky Bernstein <rocky@cpan.org>
 
 This program is distributed WITHOUT ANY WARRANTY, including but not
 limited to the implied warranties of merchantability or fitness for a

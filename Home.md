@@ -6,6 +6,7 @@ Welcome to the Perl-Devel-Trepan wiki! Here is what we've got...
   * [Devel::Trepan Debugger command aliases and command completion](http://blogs.perl.org/users/rockyb/2012/08/develtrepan-debugger-command-aliases-and-command-completion.html)
   * [Devel::Trepan Debugger evaluation of Perl statements](http://blogs.perl.org/users/rockyb/2012/08/develtrepan-debugger-evaluation-of-perl-statements.html)
   * [Location, Location, Location](http://blogs.perl.org/users/rockyb/2012/08/location-location-location.html)
+  * [Exact Perl location with B::DeparseTree (and Devel::Callsite)](http://blogs.perl.org/users/rockyb/2015/11/exact-perl-location-with-bdeparse-and-develcallsite.html)
 * [[Design-point]]
 * [[Ramble]]
 * [[Optional Plugins and Perl Modules]]

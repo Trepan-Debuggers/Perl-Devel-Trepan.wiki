@@ -16,5 +16,6 @@ In some cases when you have recommended Perl Modules installed, _Devel::Trepan_ 
 Plugins generally add dependencies on other Perl Modules. They are noted below.
 
 * [Devel::Trepan::Shell](https://metacpan.org/pod/Devel::Trepan::Shell) &mdash; Adds command _shell_ which calls [Devel::REPL](https://metacpan.org/pod/Devel::REPL)
+* [Devel::Trepan::Deparse](https://metacpan.org/pod/Devel::Trepan::Deparse) &mdash; Add commands _deparse_ which disassembles Perl code via [B::DeparseTree](https://metacpan.org/pod/B::DeparseTree) as well as _deval_ which sometimes a more robust _eval_ or _eval?_.
 * [Devel::Trepan::Disassemble](https://metacpan.org/pod/Devel::Trepan::Disassemble) &mdash; Add command _disassemble_ which disassembles Perl code via [B::Concise](https://metacpan.org/pod/B::Concise)
 * _Devel::Trepan::TTY_ &mdash; Adds command _set tty_ and options `--server tty`, and `--client_tty` which allow out-of process control via pseudo tty's.

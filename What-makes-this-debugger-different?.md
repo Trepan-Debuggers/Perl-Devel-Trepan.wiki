@@ -1,3 +1,10 @@
+I think this debugger is unique among Perl debuggers in a several ways. It certainly was a _lot_ of work to be able to do things that this debugger does. In some areas it was the first to do these things; in some cases other debuggers have followed features added here.
+
+## Contents
+
+* [Emphasis on Precision](#emphasis-on-precision)
+* [Frame Control](#frame-control)
+
 ## Emphasis on precision.
 
 Most other debuggers work off of the perl5db debugging base and wrap a fancier front-end to that.

@@ -101,3 +101,11 @@ Breakpoint 1 set in example/square.pl at line 6
 xx main::(example/multi2.pl:6 @0x43704e0)
     $sqr += $odd; $odd += 2
 ```
+
+## Frame Control
+
+Most other debuggers give you access only to the current frame only and evaluation works off of that. I think the reason that only the current frame is available is that in the presence of _local_ variables, evaluation is only accurate here.
+
+Since we try to follow the _gdb_ command sent we include the frame-switching commands _up_, _down_, and _frame_. Even without accurate evaluation, these are conveniences for other commands like _list_, _break_, and _edit_ among other commands.
+
+As for evaluation, although we can't be totally reliable, we can at least make an attempt to be helpful. _Devel::Trepan_ uses _Padwalker_ get values of lexically-scoped variables. To the extent that in Modern Perl, lexical values are used exclusively over _local_, you'll get the right answer. Still, we do give a warning when you do an evaluation in a frame other than the top-most one.

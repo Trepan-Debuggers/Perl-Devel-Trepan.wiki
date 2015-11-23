@@ -1,7 +1,7 @@
 Welcome to the Perl-Devel-Trepan wiki! There is lots of stuff here, but here are some links to the more import stuff...
 
 * [[Reference Manual (of sorts)|Trepan]]
-* [[What-makes-this-debugger-different?]]
+* [[What makes this debugger different?|What-makes-this-debugger-different?]]
 * [[Optional Plugins and Perl Modules]]
 * Blogs
   * [On writing a new Perl Debugger, Part 1 - Why?](http://blogs.perl.org/users/rockyb/2012/07/on-writing-a-new-perl-debugger-part-1---why.html)

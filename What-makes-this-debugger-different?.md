@@ -12,7 +12,7 @@ In contrast, I've worked a lot at the runtime interface to provide more accurate
 
 ### Breakpoints on calls and stopping at returns
 
-In most (all?) other Perl debuggers, when you set a breakpoint on a function, you are in fact setting it at the first line of the function, not at the function call. If you write your subroutines somethine like this:
+In most (all?) other Perl debuggers, when you set a breakpoint on a function, you are in fact setting it at the first line of the function, not at the function call. If you write your subroutines something like this:
 
 ```
 sub foo {

@@ -12,7 +12,15 @@ In contrast, I've worked a lot at the runtime interface to provide more accurate
 
 ### Breakpoints on calls and stopping at returns
 
-In most (all?) other Perl debuggers, when you set a breakpoint on a function, you are in fact setting it at the first line of the function, not at the function call. Admittedly this may not matter in most instances, but there are subtle differences.
+In most (all?) other Perl debuggers, when you set a breakpoint on a function, you are in fact setting it at the first line of the function, not at the function call. If you write your subroutines somethine like this:
+
+```
+sub foo {
+   $my_first_line = shift
+}
+```
+
+and you set a breakpoint on the line that foo is at, you won't hit this. That's because most there is no control op (COP address) on the line _foo_ is on. We do a little better in that we tell you there isn't a breakpoint on that line. We also allow you though to set a breakpoint by function. 
 
 Likewise, the "finish" command stops just before returning, and not before the last statement that may cause a return. As a result you can inspect and change the return value.
 
